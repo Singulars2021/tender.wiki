@@ -38,8 +38,14 @@ What type of animal it is?
 Same idea as "species" field
 
 ### location
+Province where is the animal
+type: String
+* required
 
 ### photo
+A photo of the animal
+type: "String" to the URL in images repo?
+* required
 
 ## Externalize labels
 It would be a good idea to have a file in /src/utils/labels.js
