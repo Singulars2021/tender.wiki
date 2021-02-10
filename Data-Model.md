@@ -41,3 +41,14 @@ Same idea as "species" field
 
 ### photo
 
+## Externalize labels
+It would be a good idea to have a file in /src/utils/labels.js
+
+```
+const ANIMAL_SPECIES = ['Gato', 'Perro', 'Aves']
+
+export ANIMAL_SPECIES;
+
+```
+
+
