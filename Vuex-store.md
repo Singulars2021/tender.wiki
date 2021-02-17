@@ -16,7 +16,7 @@ Information about the logged user
 - age
 - adoptionType (permanent, temporal)
 - specie 
-- adoptionFlow? ('I give in adoption', 'he is searching for adoption')
+- adoptionFlow? ('I give in adoption', 'he is searching for adoption') (toAdopt/toBeAdopted)
 
 ### messages ?
 
