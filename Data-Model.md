@@ -1,3 +1,11 @@
+## Users
+- id
+- name
+- desription ( or bio)
+- email
+- phoneNumber
+- location (province at this moment)
+
 ## Animals
 
 An animal has these fields. The exact name that the field should have in our firebase database must be:
@@ -42,8 +50,8 @@ Province where is the animal
 type: String
 * required
 
-### photo
-A photo of the animal
+### photos
+A collection of photos (max 5)
 type: "String" to the URL in images repo?
 * required
 
