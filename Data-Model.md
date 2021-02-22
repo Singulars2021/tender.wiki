@@ -56,7 +56,7 @@ type: "String" to the URL in images repo?
 * required
 
 ## userOwnerId
-Id of the owner of the animal (the one that firestore generates)
+Id of the owner of the animal (the one that firestore provides)
 
 ## Externalize labels
 It would be a good idea to have a file in /src/utils/labels.js
