@@ -58,6 +58,10 @@ type: "String" to the URL in images repo?
 ## userOwnerId
 Id of the owner of the animal (the one that firestore provides)
 
+## favoritedByUserId
+Array of users that set this animal as favorite
+['user1ID', 'user2ID', ...]
+
 ## Externalize labels
 It would be a good idea to have a file in /src/utils/labels.js
 
