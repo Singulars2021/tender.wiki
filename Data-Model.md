@@ -62,6 +62,9 @@ Id of the owner of the animal (the one that firestore provides)
 Array of users that set this animal as favorite
 ['user1ID', 'user2ID', ...]
 
+## disableData
+Timestamp with the date when the animal was removed
+
 ## Externalize labels
 It would be a good idea to have a file in /src/utils/labels.js
 
